@@ -33,7 +33,7 @@ x-restic: &restic
 
 services:
   db:
-    image: mariadb:11.8.9
+    image: mariadb:11.8.10
     restart: unless-stopped
     stop_grace_period: 2m
     deploy:
